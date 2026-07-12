@@ -1,0 +1,7 @@
+work/
+.nextflow*
+results/*.pdbqt
+results/*.log
+bin/rescoring_model.pkl
+*.pyc
+__pycache__/

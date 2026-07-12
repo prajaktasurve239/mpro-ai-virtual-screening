@@ -1,0 +1,5 @@
+CC(=O)OC1=CC=CC=C1C(=O)O	aspirin
+CN1C=NC2=C1C(=O)N(C(=O)N2C)C	caffeine
+CC(C)CC1=CC=C(C=C1)C(C)C(=O)O	ibuprofen
+O=C(NC1CC1)C1=CC=C(Cl)C=C1	fragment1
+CC1=CC(=NO1)C(=O)NC1CCCCC1	fragment2

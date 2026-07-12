@@ -1,0 +1,378 @@
+MODEL 1
+REMARK VINA RESULT:    -5.167      0.000      0.000
+REMARK INTER + INTRA:          -6.599
+REMARK INTER:                  -5.877
+REMARK INTRA:                  -0.722
+REMARK UNBOUND:                -0.376
+REMARK  Name = aspirin
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_10  and  C_11
+REMARK    5  A    between atoms: C_11  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -22.101  -4.379 -32.230  0.00  0.00    +0.000 A 
+ATOM      2  C   UNL     1     -22.992  -3.536 -32.904  0.00  0.00    +0.000 A 
+ATOM      3  C   UNL     1     -23.688  -2.552 -32.200  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1     -23.478  -2.386 -30.833  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1     -22.561  -3.200 -30.166  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1     -21.853  -4.193 -30.861  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -20.890  -5.005 -30.073  0.00  0.00    +0.000 C 
+ATOM      8  O   UNL     1     -21.204  -5.597 -29.053  0.00  0.00    +0.000 OA
+BRANCH   7   9
+ATOM      9  O   UNL     1     -19.620  -4.961 -30.530  0.00  0.00    +0.000 OA
+ATOM     10  H   UNL     1     -19.357  -5.749 -31.041  0.00  0.00    +0.000 HD
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  11
+ATOM     11  O   UNL     1     -21.390  -5.383 -32.926  0.00  0.00    +0.000 OA
+BRANCH  11  13
+ATOM     12  C   UNL     1     -20.649  -5.555 -35.164  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1     -20.349  -5.025 -33.793  0.00  0.00    +0.000 C 
+ATOM     14  O   UNL     1     -19.353  -4.378 -33.511  0.00  0.00    +0.000 OA
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+TORSDOF 4
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -5.004      5.104      7.636
+REMARK INTER + INTRA:          -6.404
+REMARK INTER:                  -5.837
+REMARK INTRA:                  -0.567
+REMARK UNBOUND:                -0.376
+REMARK  Name = aspirin
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_10  and  C_11
+REMARK    5  A    between atoms: C_11  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -19.392  -6.070 -25.648  0.00  0.00    +0.000 A 
+ATOM      2  C   UNL     1     -19.987  -7.336 -25.688  0.00  0.00    +0.000 A 
+ATOM      3  C   UNL     1     -19.196  -8.482 -25.595  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1     -17.816  -8.370 -25.433  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1     -17.225  -7.108 -25.354  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1     -18.008  -5.948 -25.446  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -17.296  -4.648 -25.340  0.00  0.00    +0.000 C 
+ATOM      8  O   UNL     1     -16.138  -4.498 -25.696  0.00  0.00    +0.000 OA
+BRANCH   7   9
+ATOM      9  O   UNL     1     -18.006  -3.670 -24.737  0.00  0.00    +0.000 OA
+ATOM     10  H   UNL     1     -17.860  -2.784 -25.117  0.00  0.00    +0.000 HD
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  11
+ATOM     11  O   UNL     1     -20.178  -4.899 -25.744  0.00  0.00    +0.000 OA
+BRANCH  11  13
+ATOM     12  C   UNL     1     -20.216  -4.317 -28.035  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1     -21.030  -4.720 -26.842  0.00  0.00    +0.000 C 
+ATOM     14  O   UNL     1     -22.242  -4.872 -26.858  0.00  0.00    +0.000 OA
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+TORSDOF 4
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -4.899      6.326      8.038
+REMARK INTER + INTRA:          -6.277
+REMARK INTER:                  -5.553
+REMARK INTRA:                  -0.724
+REMARK UNBOUND:                -0.376
+REMARK  Name = aspirin
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_10  and  C_11
+REMARK    5  A    between atoms: C_11  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -18.347  -6.989 -26.502  0.00  0.00    +0.000 A 
+ATOM      2  C   UNL     1     -19.069  -6.665 -27.656  0.00  0.00    +0.000 A 
+ATOM      3  C   UNL     1     -18.998  -7.491 -28.778  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1     -18.233  -8.655 -28.744  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1     -17.542  -9.001 -27.582  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1     -17.605  -8.179 -26.446  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -16.848  -8.631 -25.250  0.00  0.00    +0.000 C 
+ATOM      8  O   UNL     1     -17.113  -9.660 -24.650  0.00  0.00    +0.000 OA
+BRANCH   7   9
+ATOM      9  O   UNL     1     -15.902  -7.764 -24.829  0.00  0.00    +0.000 OA
+ATOM     10  H   UNL     1     -15.011  -8.154 -24.762  0.00  0.00    +0.000 HD
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  11
+ATOM     11  O   UNL     1     -18.404  -6.161 -25.357  0.00  0.00    +0.000 OA
+BRANCH  11  13
+ATOM     12  C   UNL     1     -18.636  -3.809 -25.323  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1     -17.678  -4.964 -25.326  0.00  0.00    +0.000 C 
+ATOM     14  O   UNL     1     -16.462  -4.847 -25.296  0.00  0.00    +0.000 OA
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+TORSDOF 4
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -4.685      2.222      4.566
+REMARK INTER + INTRA:          -6.019
+REMARK INTER:                  -5.514
+REMARK INTRA:                  -0.506
+REMARK UNBOUND:                -0.376
+REMARK  Name = aspirin
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_10  and  C_11
+REMARK    5  A    between atoms: C_11  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -21.515  -4.018 -30.481  0.00  0.00    +0.000 A 
+ATOM      2  C   UNL     1     -20.620  -4.913 -31.077  0.00  0.00    +0.000 A 
+ATOM      3  C   UNL     1     -20.790  -5.285 -32.411  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1     -21.833  -4.746 -33.162  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1     -22.704  -3.823 -32.581  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1     -22.545  -3.439 -31.241  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -23.511  -2.444 -30.709  0.00  0.00    +0.000 C 
+ATOM      8  O   UNL     1     -23.891  -1.481 -31.356  0.00  0.00    +0.000 OA
+BRANCH   7   9
+ATOM      9  O   UNL     1     -23.865  -2.643 -29.421  0.00  0.00    +0.000 OA
+ATOM     10  H   UNL     1     -24.736  -2.271 -29.189  0.00  0.00    +0.000 HD
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  11
+ATOM     11  O   UNL     1     -21.360  -3.631 -29.130  0.00  0.00    +0.000 OA
+BRANCH  11  13
+ATOM     12  C   UNL     1     -19.865  -4.373 -27.456  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1     -21.177  -4.609 -28.143  0.00  0.00    +0.000 C 
+ATOM     14  O   UNL     1     -21.948  -5.513 -27.858  0.00  0.00    +0.000 OA
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+TORSDOF 4
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -4.600      5.368      6.985
+REMARK INTER + INTRA:          -5.917
+REMARK INTER:                  -5.396
+REMARK INTRA:                  -0.520
+REMARK UNBOUND:                -0.376
+REMARK  Name = aspirin
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_10  and  C_11
+REMARK    5  A    between atoms: C_11  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -19.246  -6.313 -26.536  0.00  0.00    +0.000 A 
+ATOM      2  C   UNL     1     -19.569  -6.837 -27.793  0.00  0.00    +0.000 A 
+ATOM      3  C   UNL     1     -20.023  -5.990 -28.805  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1     -20.128  -4.620 -28.578  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1     -19.770  -4.090 -27.338  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1     -19.311  -4.929 -26.311  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -18.942  -4.279 -25.028  0.00  0.00    +0.000 C 
+ATOM      8  O   UNL     1     -19.763  -3.994 -24.170  0.00  0.00    +0.000 OA
+BRANCH   7   9
+ATOM      9  O   UNL     1     -17.637  -3.947 -24.926  0.00  0.00    +0.000 OA
+ATOM     10  H   UNL     1     -17.221  -3.717 -25.778  0.00  0.00    +0.000 HD
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  11
+ATOM     11  O   UNL     1     -18.788  -7.157 -25.498  0.00  0.00    +0.000 OA
+BRANCH  11  13
+ATOM     12  C   UNL     1     -17.210  -8.863 -25.929  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1     -17.427  -7.473 -25.407  0.00  0.00    +0.000 C 
+ATOM     14  O   UNL     1     -16.535  -6.751 -24.987  0.00  0.00    +0.000 OA
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+TORSDOF 4
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -4.491      4.620      6.445
+REMARK INTER + INTRA:          -5.786
+REMARK INTER:                  -5.288
+REMARK INTRA:                  -0.498
+REMARK UNBOUND:                -0.376
+REMARK  Name = aspirin
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_10  and  C_11
+REMARK    5  A    between atoms: C_11  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -18.705  -6.481 -26.808  0.00  0.00    +0.000 A 
+ATOM      2  C   UNL     1     -17.679  -6.856 -25.934  0.00  0.00    +0.000 A 
+ATOM      3  C   UNL     1     -16.955  -5.880 -25.249  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1     -17.269  -4.533 -25.409  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1     -18.317  -4.157 -26.250  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1     -19.055  -5.128 -26.945  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -20.160  -4.640 -27.809  0.00  0.00    +0.000 C 
+ATOM      8  O   UNL     1     -21.241  -4.288 -27.364  0.00  0.00    +0.000 OA
+BRANCH   7   9
+ATOM      9  O   UNL     1     -19.901  -4.701 -29.134  0.00  0.00    +0.000 OA
+ATOM     10  H   UNL     1     -20.686  -4.563 -29.696  0.00  0.00    +0.000 HD
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  11
+ATOM     11  O   UNL     1     -19.447  -7.456 -27.514  0.00  0.00    +0.000 OA
+BRANCH  11  13
+ATOM     12  C   UNL     1     -17.975  -8.987 -28.552  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1     -18.995  -7.907 -28.761  0.00  0.00    +0.000 C 
+ATOM     14  O   UNL     1     -19.361  -7.512 -29.857  0.00  0.00    +0.000 OA
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+TORSDOF 4
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -4.403      2.684      4.379
+REMARK INTER + INTRA:          -5.679
+REMARK INTER:                  -5.304
+REMARK INTRA:                  -0.376
+REMARK UNBOUND:                -0.376
+REMARK  Name = aspirin
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_10  and  C_11
+REMARK    5  A    between atoms: C_11  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -20.092  -6.903 -33.366  0.00  0.00    +0.000 A 
+ATOM      2  C   UNL     1     -19.819  -7.426 -34.635  0.00  0.00    +0.000 A 
+ATOM      3  C   UNL     1     -20.032  -6.643 -35.771  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1     -20.488  -5.333 -35.644  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1     -20.724  -4.797 -34.377  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1     -20.513  -5.572 -33.226  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -20.779  -4.917 -31.920  0.00  0.00    +0.000 C 
+ATOM      8  O   UNL     1     -21.789  -4.268 -31.699  0.00  0.00    +0.000 OA
+BRANCH   7   9
+ATOM      9  O   UNL     1     -19.770  -5.023 -31.027  0.00  0.00    +0.000 OA
+ATOM     10  H   UNL     1     -19.964  -4.615 -30.163  0.00  0.00    +0.000 HD
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  11
+ATOM     11  O   UNL     1     -19.884  -7.682 -32.204  0.00  0.00    +0.000 OA
+BRANCH  11  13
+ATOM     12  C   UNL     1     -20.029 -10.042 -32.168  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1     -19.120  -8.854 -32.278  0.00  0.00    +0.000 C 
+ATOM     14  O   UNL     1     -17.909  -8.928 -32.421  0.00  0.00    +0.000 OA
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+TORSDOF 4
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -4.391      4.829      6.794
+REMARK INTER + INTRA:          -5.665
+REMARK INTER:                  -4.943
+REMARK INTRA:                  -0.722
+REMARK UNBOUND:                -0.376
+REMARK  Name = aspirin
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_10  and  C_11
+REMARK    5  A    between atoms: C_11  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -18.874  -6.213 -26.692  0.00  0.00    +0.000 A 
+ATOM      2  C   UNL     1     -19.008  -4.825 -26.809  0.00  0.00    +0.000 A 
+ATOM      3  C   UNL     1     -18.129  -3.980 -26.130  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1     -17.099  -4.514 -25.359  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1     -16.940  -5.897 -25.271  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1     -17.816  -6.759 -25.949  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -17.564  -8.216 -25.809  0.00  0.00    +0.000 C 
+ATOM      8  O   UNL     1     -17.657  -8.804 -24.743  0.00  0.00    +0.000 OA
+BRANCH   7   9
+ATOM      9  O   UNL     1     -17.138  -8.820 -26.939  0.00  0.00    +0.000 OA
+ATOM     10  H   UNL     1     -17.592  -9.661 -27.133  0.00  0.00    +0.000 HD
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  11
+ATOM     11  O   UNL     1     -19.758  -7.084 -27.370  0.00  0.00    +0.000 OA
+BRANCH  11  13
+ATOM     12  C   UNL     1     -20.855  -6.790 -29.443  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1     -19.618  -7.281 -28.750  0.00  0.00    +0.000 C 
+ATOM     14  O   UNL     1     -18.654  -7.762 -29.326  0.00  0.00    +0.000 OA
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+TORSDOF 4
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -4.373      1.956      3.965
+REMARK INTER + INTRA:          -5.644
+REMARK INTER:                  -5.062
+REMARK INTRA:                  -0.581
+REMARK UNBOUND:                -0.376
+REMARK  Name = aspirin
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_10  and  C_11
+REMARK    5  A    between atoms: C_11  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -22.362  -4.325 -30.527  0.00  0.00    +0.000 A 
+ATOM      2  C   UNL     1     -23.262  -3.599 -31.315  0.00  0.00    +0.000 A 
+ATOM      3  C   UNL     1     -23.119  -3.585 -32.703  0.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1     -22.100  -4.315 -33.310  0.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1     -21.225  -5.072 -32.529  0.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1     -21.357  -5.096 -31.132  0.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -20.389  -5.936 -30.382  0.00  0.00    +0.000 C 
+ATOM      8  O   UNL     1     -20.410  -7.157 -30.414  0.00  0.00    +0.000 OA
+BRANCH   7   9
+ATOM      9  O   UNL     1     -19.542  -5.242 -29.592  0.00  0.00    +0.000 OA
+ATOM     10  H   UNL     1     -19.605  -4.275 -29.701  0.00  0.00    +0.000 HD
+ENDBRANCH   7   9
+ENDBRANCH   6   7
+BRANCH   1  11
+ATOM     11  O   UNL     1     -22.489  -4.348 -29.119  0.00  0.00    +0.000 OA
+BRANCH  11  13
+ATOM     12  C   UNL     1     -23.943  -6.161 -28.684  0.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1     -23.718  -4.685 -28.536  0.00  0.00    +0.000 C 
+ATOM     14  O   UNL     1     -24.497  -3.925 -27.982  0.00  0.00    +0.000 OA
+ENDBRANCH  11  13
+ENDBRANCH   1  11
+TORSDOF 4
+ENDMDL

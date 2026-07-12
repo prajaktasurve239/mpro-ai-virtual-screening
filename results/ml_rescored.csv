@@ -1,0 +1,6 @@
+name,smiles,predicted_pIC50
+aspirin,CC(=O)OC1=CC=CC=C1C(=O)O,4.752
+caffeine,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,5.118
+ibuprofen,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O,4.639
+fragment1,O=C(NC1CC1)C1=CC=C(Cl)C=C1,4.996
+fragment2,CC1=CC(=NO1)C(=O)NC1CCCCC1,4.836
